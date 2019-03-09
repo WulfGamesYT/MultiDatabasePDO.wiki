@@ -25,5 +25,6 @@ public function getFailedConnections() : string
 ```php
 public function prepare(string $query) : MultiDatabasePDOStatement
 ```
-> **$query**<br>The SQL query string to prepare, this can contain placeholders like ':firstname'.<br>
+> **$query**<br>The SQL query string to prepare, this can contain placeholders like ':firstname'.
+
 > Returns a new instance of a `MultiDatabasePDOStatement` where you can then bind values, execute and sort/limit the results and query to all databases.
