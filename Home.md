@@ -6,9 +6,10 @@ Welcome to the MultiDatabasePDO wiki! Here I'll be posting tutorials on how to u
 * [Constructor](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#Constructor)
 * [Has Any Errors](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#Function-HasAnyErrors)
 * [Get Failed Connections](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#Function-GetFailedConnections)
-* [Prepare](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#Function-Prepare)
-* [Add Attribute](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#Function-AddPDOAttribute)
-* [Constructor](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#Constructor)
+* [Prepare Statement](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#Function-Prepare)
+* [Add PDO Attribute](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#Function-AddPDOAttribute)
+* [Generate Random ID](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#Function-GenerateRandomID)
+* [Finish & Close](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#Function-FinishAndClose)
 
 ### MultiDatabasePDOStatement
 * Test
