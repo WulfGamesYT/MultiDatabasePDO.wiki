@@ -8,8 +8,8 @@ Here is the list of all the public functions you can use in the latest version (
 public function __construct(array $connectionParamsList)
 ```
 
-**Parameters:**
-`$connectionParamsList` The list of databases to initially connect to, you must supply a DSN, username and password for each.
+**Parameters:**<br>
+> $connectionParamsList - The list of databases to initially connect to, you must supply a DSN, username and password for each.
 
 ## Function: `hasAnyErrors`
 ```php
