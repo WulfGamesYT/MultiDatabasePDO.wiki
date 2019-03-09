@@ -14,3 +14,9 @@ public function __construct(array $connectionParamsList)
 public function hasAnyErrors() : bool
 ```
 > Returns true if there were any errors connecting to all the databases initially.
+
+## Function: getFailedConnections
+```php
+public function getFailedConnections() : string
+```
+> Returns a string containing the list of databases that couldn't connect, this should never be printed out to a page - instead, it should be put in a private error log file.
