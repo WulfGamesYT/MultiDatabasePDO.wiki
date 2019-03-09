@@ -9,7 +9,7 @@ public function __construct(array $connectionParamsList)
 ```
 > **$connectionParamsList**<br>An associative array of databases to initially connect to, you must supply a DSN, username and password inside each array item in the associative array itself.
 
-## Function: **hasAnyErrors**
+## Function: hasAnyErrors
 ```php
 public function hasAnyErrors() : bool
 ```
