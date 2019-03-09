@@ -3,13 +3,13 @@ Here is the list of all the public functions you can use in the latest version (
 * The latest version of MultiDatabasePDO [can be found here](https://github.com/WulfGamesYT/MultiDatabasePDO/raw/master/MultiDatabasePDO.php).<br>
 * Usage examples and getting started [can be found here](https://github.com/WulfGamesYT/MultiDatabasePDO#getting-started).
 
-### Function: Constructor
+### Constructor
 ```php
 public function __construct(array $connectionParamsList)
 ```
 `$connectionParamsList` The list of databases to initially connect to, you must supply a DSN, username and password for each.
 
-### Function: Has Any Errors
+### Function: `HasAnyErrors`
 ```php
 public function hasAnyErrors() : bool
 ```
