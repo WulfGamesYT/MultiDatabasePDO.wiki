@@ -20,3 +20,10 @@ public function hasAnyErrors() : bool
 public function getFailedConnections() : string
 ```
 > Returns a string containing the list of databases that couldn't connect, this should never be printed out to a page - instead, it should be put in a private error log file.
+
+## Function: prepare
+```php
+public function prepare(string $query) : MultiDatabasePDOStatement
+```
+> **$query**<br>The SQL query string to prepare, this can contain placeholders like ':firstname'.
+> Returns a new instance of a `MultiDatabasePDOStatement` where you can then bind values, execute and sort/limit the results and query to all databases.
