@@ -9,18 +9,8 @@ public function __construct(array $connectionParamsList)
 ```
 `$connectionParamsList` The list of databases to initially connect to, you must supply a DSN, username and password for each.
 
-### Function: `HasAnyErrors`
+### Function: `hasAnyErrors`
 ```php
 public function hasAnyErrors() : bool
 ```
 Returns true if there were any errors connecting to all the databases initially.
-
-## Class: MultiDatabasePDOStatement
-This is a class to hold all the information about a query to all tables.
-
-### Function: Bind Value
-```php
-public function bindValue($nameOrNumber, $value)
-```
-`$nameOrNumber` The name or number of the placeholder (must precede with a colon ':' if using a string placeholder).<br>
-`$value` The variable or value to pass to the placeholder.
