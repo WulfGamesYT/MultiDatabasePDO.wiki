@@ -33,4 +33,4 @@ public function execute(bool $insertMode = false, string $table = "") : array
 
 > **$table **<br>If `$insertMode` is set to true, you will need to supply the name of the table you are inserting data into. Never trust user input as SQL injection can occur here!
 
-> Returns all the rows (associative, with column names as the keys) from your query, from tables in all databases you've initially connect to.
+> Returns all the rows (associative, with column names as the keys) from your query, from tables in all databases you've initially connected to.
