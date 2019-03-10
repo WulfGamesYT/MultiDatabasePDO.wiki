@@ -24,3 +24,11 @@ public function bindValue($nameOrNumber, $value)
 public function bindValues(array $items)
 ```
 > **$items**<br>The associative array of placeholders and values, for each item in the associative array it will call the `bindValue` method.
+
+## Function: execute
+```php
+public function execute(bool $insertMode = false, string $table = "") : array
+```
+> **$insertMode**<br>Whether or not you are running an `INSERT` query. If you're not inserting data don't pass any parameters into this method.
+
+> **$table **<br>If `$insertMode` is set to true, you will need to supply the name of the table you are inserting data into. Never trust user input as SQL injection can occur here!
