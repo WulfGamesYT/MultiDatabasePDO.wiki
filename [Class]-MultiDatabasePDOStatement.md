@@ -34,3 +34,31 @@ public function execute(bool $insertMode = false, string $table = "") : array
 > **$table **<br>If `$insertMode` is set to true, you will need to supply the name of the table you are inserting data into. Never trust user input as SQL injection can occur here!
 
 > Returns all the rows (associative, with column names as the keys) from your query, from tables in all databases you've initially connected to.
+
+## Function: rowCount
+```php
+public function rowCount() : int
+```
+> Returns the amount of rows there are currently from the prepared statements.
+
+## Function: getNextRow
+```php
+public function getNextRow() : ?array
+```
+> Returns the next row from the prepared statements, if there isn't another row it will return `null`.
+
+## Function: limitTo
+```php
+public function limitTo(int $limit, int $offset = 0)
+```
+> **$limit**<br>The amount of rows you want. If you pass in `-1` then it will return all rows (or `PHP_INT_MAX`).
+
+> **$offset**<br>The optional offset, for example passing in `2` will remove the first two rows.
+
+## Function: sortBy
+```php
+public function sortBy(string $column, string $direction)
+```
+> **$column**<br>The name of the column in your table(s) that you want to sort by.
+
+> **$direction**<br>The order you want your results (numbers or strings/objects) to be ordered by, must be either `ASC` or `DESC`.
