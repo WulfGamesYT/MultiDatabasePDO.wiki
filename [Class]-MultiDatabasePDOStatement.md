@@ -18,3 +18,9 @@ public function bindValue($nameOrNumber, $value)
 > **$nameOrNumber**<br>The name or number of the placeholder (must precede with a colon ':' if using a string placeholder).
 
 > **$value**<br>The variable or value to pass to the placeholder.
+
+## Function: bindValues
+```php
+public function bindValues(array $items)
+```
+> **$items**<br>The associative array of placeholders and values, for each item in the associative array it will call the `bindValue` method.
