@@ -52,3 +52,9 @@ public function generateRandomID(string $column, string $table, int $length = 48
 > **$table**<br>The name of the table(s) in your databases where you want this random string to be in.
 
 > **$length**<br>The length of the random string, must be a positive integer!
+
+## Function: finishAndClose
+```php
+public function finishAndClose()
+```
+> Will close all connections, delete all statements and every returned row.
