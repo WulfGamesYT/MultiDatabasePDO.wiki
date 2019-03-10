@@ -1,9 +1,20 @@
-## Class: MultiDatabasePDOStatement
-This is a class to hold all the information about a query to all tables.
+Here is the list of all the functions in the latest version.<br>
+**WARNING:** Some functions might not be available, or some functions might work differently in older versions.
 
-### Function: Bind Value
+## Constructor
+```php
+public function __construct(array $pdoDatabases, string $query)
+```
+> **$pdoDatabases**<br>The array of PDO connections for each prepared statement to be run with.
+
+> **$query**<br>The SQL query 
+
+> **PLEASE NOTE:** You won't need to use `new MultiDatabasePDOStatement()` in your code, instead can use the `prepare` method in the `MultiDatabasePDO` class which will return a new instance of this `MultiDatabasePDOStatement` class.
+
+## Function: bindValue
 ```php
 public function bindValue($nameOrNumber, $value)
 ```
-`$nameOrNumber` The name or number of the placeholder (must precede with a colon ':' if using a string placeholder).<br>
-`$value` The variable or value to pass to the placeholder.
+> **$nameOrNumber**<br>The name or number of the placeholder (must precede with a colon ':' if using a string placeholder).
+
+> **$value**<br>The variable or value to pass to the placeholder.
