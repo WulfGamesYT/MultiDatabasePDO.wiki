@@ -36,3 +36,9 @@ public function addPDOAttribute(int $attribute, $value)
 > **$attribute**<br>The PDO attribute, can be [any attribute from here](https://secure.php.net/manual/en/pdo.setattribute.php).
 
 > **$value**<br>The PDO attribute value, can be [any value from here](https://secure.php.net/manual/en/pdo.setattribute.php).
+
+## Function: addPDOAttributes
+```php
+public function addPDOAttributes(array $items)
+```
+> **$items**<br>The associative array of attributes and values, for each item in the associative array it will call the `addPDOAttribute` method.
