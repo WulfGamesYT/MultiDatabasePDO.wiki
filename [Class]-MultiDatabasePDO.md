@@ -28,3 +28,11 @@ public function prepare(string $query) : MultiDatabasePDOStatement
 > **$query**<br>The SQL query string to prepare, this can contain placeholders like ':firstname'.
 
 > Returns a new instance of a `MultiDatabasePDOStatement` where you can then bind values, execute and sort/limit the results and query to all databases.
+
+## Function: addPDOAttribute
+```php
+public function addPDOAttribute(int $attribute, $value)
+```
+> **$attribute**<br>The PDO attribute, can be [any attribute from here](https://secure.php.net/manual/en/pdo.setattribute.php).
+
+> **$value**<br>The PDO attribute value, can be [any value from here](https://secure.php.net/manual/en/pdo.setattribute.php).
