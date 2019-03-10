@@ -1,5 +1,5 @@
 Here is the list of all the functions in the latest version.<br>
-**WARNING:** Some functions might not be available, or some functions might work differently in older versions.
+**WARNING:** Some functions might not be available/work differently in older versions.
 
 ## Constructor
 ```php
