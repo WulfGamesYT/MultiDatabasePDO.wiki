@@ -1,6 +1,6 @@
 Welcome to the MultiDatabasePDO wiki! Here I'll be posting tutorials on how to use this library and putting the documentation for everyone to use. I'll try to keep things as simple as possible.
 
-* The latest version of MultiDatabasePDO [can be found here](https://github.com/WulfGamesYT/MultiDatabasePDO/raw/master/MultiDatabasePDO.php).<br>
+* The latest version of MultiDatabasePDO [can be found here](https://github.com/WulfGamesYT/MultiDatabasePDO/raw/master/MultiDatabasePDO.php).
 * Usage examples and getting started [can be found here](https://github.com/WulfGamesYT/MultiDatabasePDO#getting-started).
 * Websites using MultiDatabasePDO [can be found here](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/Websites-Using-MultiDatabasePDO).
 
