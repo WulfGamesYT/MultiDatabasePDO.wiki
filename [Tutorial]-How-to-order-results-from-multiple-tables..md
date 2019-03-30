@@ -1,4 +1,4 @@
-Say if you have a competition with tables in your databases called "Competition" and each row has a team and their score, and you want to display a leaderboards on your website to show the top 10 teams with the most score, all you need to do is the following:
+Say if you have a competition with tables in your databases called "Competition" and each row has a team and their score, and you want to display a leaderboard on your website to show the top 10 teams with the most score, all you need to do is the following:
 
 How it works:
 1. You query all tables to find the top 10 scores in each table.
