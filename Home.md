@@ -2,7 +2,6 @@ Welcome to the MultiDatabasePDO wiki! Here I'll be posting tutorials on how to u
 
 * The latest version of MultiDatabasePDO [can be found here](https://github.com/WulfGamesYT/MultiDatabasePDO/releases).
 * Usage examples and getting started [can be found here](https://github.com/WulfGamesYT/MultiDatabasePDO#getting-started).
-* Websites using MultiDatabasePDO [can be found here](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/Websites-Using-MultiDatabasePDO).
 
 ## Documentation
 
@@ -13,7 +12,7 @@ Welcome to the MultiDatabasePDO wiki! Here I'll be posting tutorials on how to u
 * [Function: Prepare Statement](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#function-prepare)
 * [Function: Add PDO Attribute](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#function-addpdoattribute)
 * [Function: Add PDO Attributes](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#function-addpdoattributes)
-* [Function: Generate Random ID](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#function-generaterandomid)
+* [Function: Generate MDGUID](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#function-generatemdguid)
 * [Function: Finish & Close](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDO#function-finishandclose)
 
 ### MultiDatabasePDOStatement
@@ -22,6 +21,7 @@ Welcome to the MultiDatabasePDO wiki! Here I'll be posting tutorials on how to u
 * [Function: Bind Values](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDOStatement#function-bindvalues)
 * [Function: Execute](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDOStatement#function-execute)
 * [Function: Row Count](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDOStatement#function-rowcount)
+* [Function: Get All Rows](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDOStatement#function-getallrows)
 * [Function: Get Next Row](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDOStatement#function-getnextrow)
 * [Function: Limit To](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDOStatement#function-limitto)
 * [Function: Sort By](https://github.com/WulfGamesYT/MultiDatabasePDO/wiki/%5BClass%5D-MultiDatabasePDOStatement#function-sortby)
