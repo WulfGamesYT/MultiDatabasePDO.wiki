@@ -27,19 +27,25 @@ public function bindValues(array $items)
 
 ## Function: execute
 ```php
-public function execute(bool $insertMode = false, string $table = "") : array
+public function execute(bool $insertMode = false, string $table = "") : bool
 ```
 > **$insertMode**<br>Whether or not you are running an `INSERT` query. If you're not inserting data don't pass any parameters into this method.
 
 > **$table **<br>If `$insertMode` is set to true, you will need to supply the name of the table you are inserting data into. Never trust user input as SQL injection can occur here!
 
-> Returns all the rows (associative, with column names as the keys) from your query, from tables in all databases you've initially connected to.
+> Returns true if all the queries to each database table were successful.
 
 ## Function: rowCount
 ```php
 public function rowCount() : int
 ```
 > Returns the amount of rows there are currently from the prepared statements.
+
+## Function: getAllRows
+```php
+public function getAllRows() : array
+```
+> Fetches all the current rows.
 
 ## Function: getNextRow
 ```php
