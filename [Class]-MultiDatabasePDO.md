@@ -41,15 +41,11 @@ public function addPDOAttributes(array $items)
 ```
 > **$items**<br>The associative array of attributes and values, for each item in the associative array it will call the `addPDOAttribute` method.
 
-## Function: generateRandomID
+## Function: generateMDGUID
 ```php
-public function generateRandomID(string $column, string $table, int $length = 48) : string
+public function generateMDGUID() : string
 ```
-> **$column**<br>The name of the column in your databases to check the random string against.
-
-> **$table**<br>The name of the table(s) in your databases where you want this random string to be in.
-
-> **$length**<br>The length of the random string, must be a positive integer!
+> Generates a new, truly unique MDGUID and inserts it into the queue table. Returns the MDGUID as a string.
 
 ## Function: finishAndClose
 ```php
